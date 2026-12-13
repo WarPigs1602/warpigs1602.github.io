@@ -5,8 +5,8 @@
   <meta name="google-site-verification" content="HzU26bzUNK2rxMJgJg_UzhuuNyTmGB6E0NZ7vQaztsk" />
   <meta name="msvalidate.01" content="451F00E7EA9827042839908A8E35F09C" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>jWebIRC 3 - Modern Web-Based IRC Client</title>
-  <meta name="description" content="jWebIRC 3 is a modern web-based IRC client with a refreshed Nocturne interface, built with Jakarta EE, WebSockets, and Bootstrap." />
+  <title>IRC Projects by Andreas Pschorn</title>
+  <meta name="description" content="Explore three open-source IRC projects by Andreas Pschorn: the jWebIRC 3 web client, Fish-IRCd server, and JServ services framework." />
   <style>
     :root {
       --bg: #0b0f14;
@@ -232,16 +232,15 @@
       <div class="header-inner">
         <img class="avatar" src="https://avatars.githubusercontent.com/u/176234772?v=4" alt="WarPigs1602 avatar" />
         <div>
-          <h1>jWebIRC 3</h1>
-          <div class="subtitle">Modern web-based IRC (Internet Relay Chat) client with the Nocturne interface, built with Jakarta EE, WebSockets, and Bootstrap.</div>
+          <h1>IRC Projects</h1>
+          <div class="subtitle">Open-source IRC software by Andreas Pschorn: a web client, an IRC server, and a network services framework.</div>
           <div class="badge-row">
             <span class="badge"><strong>Author:</strong> <a href="https://github.com/WarPigs1602" target="_blank" rel="noopener">Andreas Pschorn (WarPigs1602)</a></span>
-            <span class="badge"><strong>License:</strong> MIT</span>
-            <span class="badge"><strong>Live Demo:</strong> <a href="https://chat.midiandmore.net/?channels=dev" target="_blank" rel="noopener">chat.midiandmore.net</a></span>
-            <span class="badge">⭐ 3 &nbsp; 🍴 1</span>
+            <span class="badge"><strong>Projects:</strong> 3</span>
+            <span class="badge"><strong>jWebIRC Demo:</strong> <a href="https://chat.midiandmore.net/?channels=dev" target="_blank" rel="noopener">chat.midiandmore.net</a></span>
           </div>
           <div class="cta-row">
-            <a class="btn btn-primary" href="https://github.com/WarPigs1602/jwebirc/tree/jwebirc3" target="_blank" rel="noopener">View jWebIRC 3 on GitHub</a>
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
             <a class="btn btn-secondary" href="https://github.com/WarPigs1602" target="_blank" rel="noopener">Visit Developer Profile</a>
             <a class="btn btn-secondary" href="https://chat.midiandmore.net/?channels=dev" target="_blank" rel="noopener">Try Live Demo</a>
           </div>
@@ -251,8 +250,38 @@
   </header>
 
   <main class="container">
+    <section id="projects">
+      <h2>Projects</h2>
+      <p class="lead">
+        These projects cover three parts of an IRC network: a browser-based chat client, an IRC server, and services that connect to a server over the P10 protocol.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>jWebIRC 3 — Web Client</h3>
+          <p><a href="https://github.com/WarPigs1602/jwebirc/tree/jwebirc3" target="_blank" rel="noopener">github.com/WarPigs1602/jwebirc/tree/jwebirc3</a></p>
+          <p class="small">A browser-based IRC client rebuilt with the Nocturne interface. It connects to IRC networks through WebSockets and includes IRCv3 capability negotiation, SASL, WEBIRC/CGIIRC, CAPTCHA options, an independent plugin system, and configurable themes. Built with Jakarta EE 11 and Bootstrap 5; requires JDK 21 or later. The jwebirc3 branch has no precompiled release.</p>
+          <p><span class="tag">Jakarta EE 11</span> <span class="tag">WebSockets</span> <span class="tag">MIT</span></p>
+          <p><a class="btn btn-secondary" href="#jwebirc-details">Project details</a></p>
+        </div>
+        <div class="card">
+          <h3>Fish-IRCd — IRC Server</h3>
+          <p><a href="https://github.com/WarPigs1602/Fish-IRCd" target="_blank" rel="noopener">github.com/WarPigs1602/Fish-IRCd</a></p>
+          <p class="small">An actively developed server based on Undernet's ircu2, with selected snircd changes and the P10 server-to-server protocol. Features include IPv4/IPv6, TLS, SASL, WebSocket listeners, and IRCv3 capabilities such as BATCH and CHATHISTORY. It is a development snapshot, not a ready-to-run network configuration; review the sample configuration before deployment.</p>
+          <p><span class="tag">P10</span> <span class="tag">CMake</span> <span class="tag">GPL-1.0-or-later</span></p>
+          <p><a class="btn btn-secondary" href="#fish-ircd">Project details</a></p>
+        </div>
+        <div class="card">
+          <h3>JServ — IRC Services</h3>
+          <p><a href="https://github.com/WarPigs1602/JServ" target="_blank" rel="noopener">github.com/WarPigs1602/JServ</a></p>
+          <p class="small">A Java 17 framework that links to an IRC network over P10 and registers standalone services as IRC nicknames. It includes ChanServ, OperServ, HelpServ, HostServ, SASL authentication against ChanServ accounts, SQLite/PostgreSQL persistence, and an optional token-and-password-protected WebSocket API that is disabled by default.</p>
+          <p><span class="tag">Java 17</span> <span class="tag">P10</span> <span class="tag">GPL-2.0-only</span></p>
+          <p><a class="btn btn-secondary" href="#jserv">Project details</a></p>
+        </div>
+      </div>
+    </section>
+
     <section>
-      <h2>About</h2>
+      <h2 id="jwebirc-details">jWebIRC 3 — Web Client</h2>
       <p class="lead">
         jWebIRC 3 rebuilds the web client with the Nocturne interface: glass panels, pill tabs, gradient accents,
         a split-screen login, and dark and light themes. The Jakarta EE server code, configuration parameters, and IRC
@@ -449,14 +478,94 @@
       </div>
     </section>
 
-    <section>
-      <h2>Links</h2>
+    <section id="fish-ircd">
+      <h2>Fish-IRCd — Server Details</h2>
+      <p class="lead">
+        Fish-IRCd is an actively developed IRC server based on Undernet's ircu2. It incorporates selected changes from snircd,
+        aims to improve compatibility with snircd, and retains ircu2's P10 server-to-server protocol. The repository is a development
+        snapshot rather than a production-ready network configuration.
+      </p>
+      <p class="small">
+        <a href="https://github.com/WarPigs1602/Fish-IRCd" target="_blank" rel="noopener">Browse the Fish-IRCd source and documentation on GitHub</a>.
+        It is distributed under the GNU General Public License, version 1 or any later version.
+      </p>
       <div class="grid">
         <div class="card">
-          <h3>Project Repository</h3>
-          <p><a href="https://github.com/WarPigs1602/jwebirc/tree/jwebirc3" target="_blank" rel="noopener">github.com/WarPigs1602/jwebirc/tree/jwebirc3</a></p>
-          <p class="small">jWebIRC 3 source code and documentation. No precompiled release is available yet.</p>
+          <h3>Protocol and Compatibility</h3>
+          <p>Uses the P10 server protocol and ircu2-derived configuration, with selected snircd changes and a stated goal of improving snircd compatibility.</p>
         </div>
+        <div class="card">
+          <h3>Network Features</h3>
+          <p>Supports IPv4 and IPv6, SASL, WebSocket listeners, and IRCv3 capabilities including BATCH and CHATHISTORY.</p>
+        </div>
+        <div class="card">
+          <h3>TLS Options</h3>
+          <p>TLS can use OpenSSL, GnuTLS, or libtls. The build can also be configured without TLS; choose the backend when configuring the build.</p>
+        </div>
+        <div class="card">
+          <h3>Build and Tests</h3>
+          <p>Uses CMake and provides C unit tests plus Python integration tests. The integration suite can use Docker Compose for disposable IRC server topologies.</p>
+        </div>
+      </div>
+      <h3 style="margin-top:18px;font-size:16px;">POSIX Build Example</h3>
+      <div class="code-block">
+        sudo apt-get install build-essential cmake bison libssl-dev<br />
+        ./configure -DFISH_TLS_BACKEND=OPENSSL<br />
+        make<br />
+        make test<br />
+        make install
+      </div>
+      <p class="small" style="margin-top:8px;">
+        The example configuration must be reviewed before exposing a server to a network. Set the server identity, network links,
+        operator credentials, and TLS certificate paths. The repository includes separate installation guides for macOS and Windows.
+      </p>
+    </section>
+
+    <section id="jserv">
+      <h2>JServ — Services Details</h2>
+      <p class="lead">
+        JServ is a Java 17-or-newer framework inspired by Newserv. It connects to an IRC network through a configured P10 uplink,
+        registers standalone services as IRC nicknames, and dispatches private messages and network events to them. Internal
+        backends add commands to OperServ instead of registering separate nicknames. JServ tracks network state and reconnects
+        after an uplink disconnect.
+      </p>
+      <p class="small">
+        <a href="https://github.com/WarPigs1602/JServ" target="_blank" rel="noopener">Browse the JServ source and documentation on GitHub</a>.
+        JServ is licensed under the GNU General Public License version 2 only.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>Service Framework</h3>
+          <p>The service API exposes private messages, network events and state, channel operations, and periodic timer callbacks. Services are registered through Java's ServiceLoader.</p>
+        </div>
+        <div class="card">
+          <h3>Included Services</h3>
+          <p>Sixteen built-in service types cover ChanServ account and channel management, OperServ administration, HelpServ support menus, HostServ virtual hosts, SASL authentication, Request, SpamScan, ProxyScan, TrojanScan, ChanFix, and A4Stats. Internal OperServ backends provide network information, echo, nickname history, search, and trust administration. JServ ports substantial functionality from Newserv and related projects, but is not a complete replacement for every original module.</p>
+        </div>
+        <div class="card">
+          <h3>Storage and Management API</h3>
+          <p>Persistent services use shared JDBC access with SQLite or PostgreSQL. An optional WebSocket API provides real-time network events, read-only queries, and configured commands and service functions. It uses token and password authentication, binds to loopback, and is disabled by default.</p>
+        </div>
+        <div class="card">
+          <h3>Requirements</h3>
+          <p>Requires Java 17 or newer, Maven, and a P10 uplink configured to accept the server name, numeric, and password.</p>
+        </div>
+      </div>
+      <h3 style="margin-top:18px;font-size:16px;">Build and Run</h3>
+      <div class="code-block">
+        mvn clean package<br />
+        java -jar target/jserv-1.0-SNAPSHOT-jar-with-dependencies.jar config.json
+      </div>
+      <p class="small" style="margin-top:8px;">
+        Configure the uplink, service users, and database in <code>config.json</code> before connecting. Keep passwords,
+        database credentials, and API tokens out of version control. The optional <code>--debug</code> mode logs P10 traffic,
+        which may include user messages and host information.
+      </p>
+    </section>
+
+    <section>
+      <h2>More Links</h2>
+      <div class="grid">
         <div class="card">
           <h3>Developer Profile</h3>
           <p><a href="https://github.com/WarPigs1602" target="_blank" rel="noopener">github.com/WarPigs1602</a></p>
@@ -478,8 +587,8 @@
 
   <footer>
     <div class="container">
-      jWebIRC is released under the <a href="https://github.com/WarPigs1602/jwebirc/blob/jwebirc3/LICENSE" target="_blank" rel="noopener">MIT License</a>.
-      This page is hosted on GitHub Pages.
+      Each project is distributed under its own license; see the linked repositories for details.
+      This project overview is hosted on GitHub Pages.
     </div>
   </footer>
 </body>
