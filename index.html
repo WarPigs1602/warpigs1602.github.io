@@ -5,8 +5,8 @@
   <meta name="google-site-verification" content="HzU26bzUNK2rxMJgJg_UzhuuNyTmGB6E0NZ7vQaztsk" />
   <meta name="msvalidate.01" content="451F00E7EA9827042839908A8E35F09C" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>jWebIRC - Modern Web-Based IRC Client</title>
-  <meta name="description" content="jWebIRC is a modern web-based IRC client built with Jakarta EE, WebSockets, and Bootstrap." />
+  <title>jWebIRC 3 - Modern Web-Based IRC Client</title>
+  <meta name="description" content="jWebIRC 3 is a modern web-based IRC client with a refreshed Nocturne interface, built with Jakarta EE, WebSockets, and Bootstrap." />
   <style>
     :root {
       --bg: #0b0f14;
@@ -232,8 +232,8 @@
       <div class="header-inner">
         <img class="avatar" src="https://avatars.githubusercontent.com/u/176234772?v=4" alt="WarPigs1602 avatar" />
         <div>
-          <h1>jWebIRC</h1>
-          <div class="subtitle">Modern web-based IRC (Internet Relay Chat) client built with Jakarta EE, WebSockets, and Bootstrap.</div>
+          <h1>jWebIRC 3</h1>
+          <div class="subtitle">Modern web-based IRC (Internet Relay Chat) client with the Nocturne interface, built with Jakarta EE, WebSockets, and Bootstrap.</div>
           <div class="badge-row">
             <span class="badge"><strong>Author:</strong> <a href="https://github.com/WarPigs1602" target="_blank" rel="noopener">Andreas Pschorn (WarPigs1602)</a></span>
             <span class="badge"><strong>License:</strong> MIT</span>
@@ -241,7 +241,7 @@
             <span class="badge">⭐ 3 &nbsp; 🍴 1</span>
           </div>
           <div class="cta-row">
-            <a class="btn btn-primary" href="https://github.com/WarPigs1602/jwebirc" target="_blank" rel="noopener">View Project on GitHub</a>
+            <a class="btn btn-primary" href="https://github.com/WarPigs1602/jwebirc/tree/jwebirc3" target="_blank" rel="noopener">View jWebIRC 3 on GitHub</a>
             <a class="btn btn-secondary" href="https://github.com/WarPigs1602" target="_blank" rel="noopener">Visit Developer Profile</a>
             <a class="btn btn-secondary" href="https://chat.midiandmore.net/?channels=dev" target="_blank" rel="noopener">Try Live Demo</a>
           </div>
@@ -254,13 +254,14 @@
     <section>
       <h2>About</h2>
       <p class="lead">
-        jWebIRC brings IRC into the modern browser era with a clean, responsive UI and a robust Jakarta EE backend.
-        It is designed for operators who want a deployable webchat with production-ready features such as WEBIRC/CGIIRC,
-        SASL authentication, IRCv3 capability negotiation, CAPTCHA protection, and an independent plugin system.
-        All preferences are persisted in browser localStorage, and the interface adapts to desktop and mobile devices.
+        jWebIRC 3 rebuilds the web client with the Nocturne interface: glass panels, pill tabs, gradient accents,
+        a split-screen login, and dark and light themes. The Jakarta EE server code, configuration parameters, and IRC
+        feature set remain compatible with jWebIRC, with optional login through network services as an alternative to SASL.
+        It includes WEBIRC/CGIIRC, IRCv3 capability negotiation, CAPTCHA protection, and an independent plugin system.
+        User preferences are saved in browser localStorage, and the responsive interface adapts to desktop and mobile devices.
       </p>
       <p class="small">
-        For detailed documentation, see <a href="https://github.com/WarPigs1602/jwebirc" target="_blank" rel="noopener">jwebirc/README.md</a>.
+        For detailed documentation, see the <a href="https://github.com/WarPigs1602/jwebirc/blob/jwebirc3/README.md" target="_blank" rel="noopener">jWebIRC 3 README</a>.
       </p>
     </section>
 
@@ -277,7 +278,7 @@
         </div>
         <div class="card">
           <h3>Authentication</h3>
-          <p>Optional SASL support with PLAIN, SCRAM-SHA-256, and SCRAM-SHA-512 mechanisms.</p>
+          <p>Optional SASL with PLAIN and SCRAM mechanisms, or network-services login (for example, NickServ IDENTIFY) instead of SASL.</p>
         </div>
         <div class="card">
           <h3>IRCv3 Ready</h3>
@@ -293,7 +294,11 @@
         </div>
         <div class="card">
           <h3>Customizable UI</h3>
-          <p>Adjustable font size, hue rotation, hide topic/nicklist toggles, and sidebar mode. All saved to localStorage.</p>
+          <p>The Nocturne design includes dark and light themes, plus adjustable font size, hue, topic and nicklist visibility, and sidebar mode. Preferences are saved in localStorage.</p>
+        </div>
+        <div class="card">
+          <h3>Theme System</h3>
+          <p>Switch between the included dark and light palettes or create custom CSS themes independently of frontend plugins.</p>
         </div>
         <div class="card">
           <h3>Plugin System</h3>
@@ -351,30 +356,19 @@
     <section>
       <h2>Quick Start</h2>
       <p class="lead">
-        The fastest way to try jWebIRC is to download the precompiled WAR and deploy it to your Jakarta EE server.
-        For a production-ready setup, use server-managed context parameters so your configuration survives WAR upgrades.
+        The <code>jwebirc3</code> branch does not currently have a precompiled release. Build the WAR from source and deploy it
+        to a Jakarta EE 11-compatible application server.
       </p>
 
-      <h3 style="margin-top:18px;font-size:16px;">Option A: Precompiled WAR</h3>
-      <ol>
-        <li>Download <a href="https://github.com/WarPigs1602/jwebirc/releases/download/260801/jwebirc.war" target="_blank" rel="noopener">jwebirc.war</a></li>
-        <li>Deploy to your server:
-          <ul>
-            <li><strong>GlassFish / Payara:</strong> copy to <code>domains/domain1/autodeploy/</code></li>
-            <li><strong>TomEE:</strong> copy to <code>webapps/</code></li>
-          </ul>
-        </li>
-        <li>Open <code>http://localhost:8080/jwebirc/</code></li>
-      </ol>
-
-      <h3 style="margin-top:18px;font-size:16px;">Option B: Build from Source</h3>
+      <h3 style="margin-top:18px;font-size:16px;">Build from the jwebirc3 Branch</h3>
       <div class="code-block">
-        git clone https://github.com/WarPigs1602/jwebirc.git<br />
+        git clone --branch jwebirc3 https://github.com/WarPigs1602/jwebirc.git<br />
         cd jwebirc<br />
         <span class="highlight">mvn -f web/WEB-INF/pom.xml clean package</span>
       </div>
       <p class="small" style="margin-top:8px;">
-        Then deploy <code>jwebirc/target/jwebirc.war</code> and open <code>http://localhost:8080/jwebirc/</code>.
+        Deploy the generated <code>jwebirc/target/jwebirc3.war</code> to your server (for example, GlassFish/Payara <code>domains/domain1/autodeploy/</code>
+        or TomEE <code>webapps/</code>), then open <code>http://localhost:8080/jwebirc3/</code>.
       </p>
     </section>
 
@@ -386,12 +380,20 @@
         <li>Maven 3.9+</li>
       </ul>
       <p class="small">
-        See the <a href="https://github.com/WarPigs1602/jwebirc#jakarta-ee-integration--correct-version" target="_blank" rel="noopener">Jakarta EE Integration notes</a> for version compatibility details.
+        See the <a href="https://github.com/WarPigs1602/jwebirc/blob/jwebirc3/README.md#jakarta-ee-integration--correct-version" target="_blank" rel="noopener">Jakarta EE Integration notes</a> for version compatibility details.
       </p>
     </section>
 
     <section>
       <h2>Recent Changes & Bug Fixes</h2>
+      <div class="card">
+        <h3>jWebIRC 3: Nocturne Redesign and Services Login (December 2026)</h3>
+        <p>
+          The jwebirc3 branch introduces the Nocturne interface with dark and light themes, while retaining the existing
+          server code and IRC feature set. It also adds optional network-services login as an alternative to SASL and
+          includes recent performance improvements.
+        </p>
+      </div>
       <div class="card">
         <h3>SSL/TLS Connection Robustness (May 2026)</h3>
         <p>
@@ -452,8 +454,8 @@
       <div class="grid">
         <div class="card">
           <h3>Project Repository</h3>
-          <p><a href="https://github.com/WarPigs1602/jwebirc" target="_blank" rel="noopener">github.com/WarPigs1602/jwebirc</a></p>
-          <p class="small">Source code, releases, and documentation.</p>
+          <p><a href="https://github.com/WarPigs1602/jwebirc/tree/jwebirc3" target="_blank" rel="noopener">github.com/WarPigs1602/jwebirc/tree/jwebirc3</a></p>
+          <p class="small">jWebIRC 3 source code and documentation. No precompiled release is available yet.</p>
         </div>
         <div class="card">
           <h3>Developer Profile</h3>
@@ -476,7 +478,7 @@
 
   <footer>
     <div class="container">
-      jWebIRC is released under the <a href="https://github.com/WarPigs1602/jwebirc/blob/master/LICENSE" target="_blank" rel="noopener">MIT License</a>.
+      jWebIRC is released under the <a href="https://github.com/WarPigs1602/jwebirc/blob/jwebirc3/LICENSE" target="_blank" rel="noopener">MIT License</a>.
       This page is hosted on GitHub Pages.
     </div>
   </footer>
